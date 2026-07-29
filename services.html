@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Flanty</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span>
+        flanty.dev
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="services.html" class="active" data-i18n="nav.services">Services</a></li>
+        <li><a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="process.html" data-i18n="nav.process">Process</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="lang-toggle">RU</button>
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="container" style="padding-top: 8rem;">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="sp.eyebrow">// services</span>
+        <h1 data-i18n="sp.title">What I can build for you.</h1>
+        <p data-i18n="sp.sub">Each project starts with a conversation. Tell me what you need — I'll figure out how.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="card-icon">🌐</div>
+          <h3 data-i18n="sp.web.title">Websites</h3>
+          <p data-i18n="sp.web.items">Landing pages · Corporate sites · E-commerce · Personal portfolios · Web apps</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">📱</div>
+          <h3 data-i18n="sp.mob.title">Mobile apps</h3>
+          <p data-i18n="sp.mob.items">iOS (Swift / SwiftUI) · Cross-platform · App Store publishing</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🤖</div>
+          <h3 data-i18n="sp.bot.title">Bots & automation</h3>
+          <p data-i18n="sp.bot.items">Telegram bots · Discord bots · Scrapers · Scheduled jobs · Integrations</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🔌</div>
+          <h3 data-i18n="sp.api.title">Backend & APIs</h3>
+          <p data-i18n="sp.api.items">REST APIs · Databases · Auth systems · Cloud deployment</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🎨</div>
+          <h3 data-i18n="sp.design.title">UI & prototypes</h3>
+          <p data-i18n="sp.design.items">Interface mockups · Interactive prototypes · Design tokens · Style guides</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">💡</div>
+          <h3 data-i18n="sp.consult.title">Consulting</h3>
+          <p data-i18n="sp.consult.items">Code review · Architecture help · Learning support · Debugging sessions</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 4rem;">
+        <a href="contact.html" class="btn btn-primary" data-i18n="hero.cta1">Start a project</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="social-row">
+          <a href="https://github.com/unforgettableflanthy?tab=repositories" target="_blank" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          <a href="https://t.me/Flanthy" target="_blank" aria-label="Telegram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12s5.374 12 12 12 12-5.373 12-12S18.626 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.643.135-.953l11.566-4.458c.538-.196 1.006.128.832.941z"/></svg></a>
+          <a href="mailto:flanthybio@gmail.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        </div>
+        <p data-i18n="footer.made">Made with care in Moscow.</p>
+        <p data-i18n="footer.rights">© 2026 Flanty. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

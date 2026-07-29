@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#06060b"/>
+  <rect width="64" height="64" rx="14" fill="url(#g)" opacity="0.15"/>
+  <text x="32" y="46" font-family="'Space Grotesk', -apple-system, sans-serif"
+        font-size="42" font-weight="700" text-anchor="middle"
+        fill="url(#g)">F</text>
+  <circle cx="52" cy="12" r="3" fill="#a855f7" filter="url(#glow)"/>
+  <circle cx="52" cy="12" r="2" fill="#ffffff"/>
+</svg>
